@@ -1,6 +1,6 @@
-# Getting Started with CLI-OS
+# Getting Started with YigiTux
 
-Welcome to CLI-OS, a simple command-line interface project written in C. This guide will help you set up, build, and run CLI-OS.
+Welcome to YigiTux, a simple command-line interface project written in C. This guide will help you set up, build, and run YigiTux.
 
 ## Prerequisites
 Before you start, make sure you have:
@@ -17,43 +17,43 @@ gcc --version
 ## Clone the Repository
 Clone the repo and navigate into it:
 ```bash
-git clone https://github.com/yourusername/CLI-OS-v1.1.git
-cd CLI-OS-v1.1
+git clone https://github.com/yourusername/YigiTux.git
+cd YigiTux
 ```
 
-## Build CLI-OS
+## Build YigiTux
 Compile the project using both source files:
 ```bash
-gcc main.c commands.c -o cli-os
+gcc main.c commands.c -o yigitux
 ```
 
-## Run CLI-OS
+## Run YigiTux
 Start the CLI by running:
 ```bash
-./cli-os
+./yigitux
 ```
 
 You should see the welcome banner and the prompt:
-`yigit-$`
+`yigitux-user-$`
 
 ## Built-in Commands
 Available commands:
 - help — Show all commands
-- about — Show CLI-OS version
+- about — Show YigiTux version
 - exit — Exit the CLI
-- echo — Print text, e.g., `echo Hello CLI-OS`
+- echo — Print text, e.g., `echo Hello YigiTux!`
 - clear — Clear the terminal screen
 - time — Show current system time
 - random — Generate a random number between 0–99
 
 ## Example usage:
 ```
-yigit-$ echo Hello CLI-OS: Hello CLI-OS
-yigit-$ time: 14:35:08
-yigit-$ random: Random number: 42
+yigitux-user-$ echo Hello YigiTux!: Hello YigiTux!
+yigitux-user-$ time: 14:35:08
+yigitux-user-$ random: Random number: 42
 ```
 ## License
-CLI-OS is licensed under the MIT License. See the LICENSE file in the project root for full details.
+YigiTux is licensed under the MIT License. See the LICENSE file in the project root for full details.
 
 ## Author
 Yiğit ALP — 2026
