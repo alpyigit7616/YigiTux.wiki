@@ -57,4 +57,4 @@ YigiTux is licensed under the MIT License. See the LICENSE file in the project r
 
 ## Author
 Yiğit ALP — 2026
-Version 1.1
+Version 1.2
