@@ -17,7 +17,7 @@ gcc --version
 ## Clone the Repository
 Clone the repo and navigate into it:
 ```bash
-git clone https://github.com/yourusername/YigiTux.git
+git clone https://github.com/alpyigit7616/YigiTux.git
 cd YigiTux
 ```
 
@@ -45,6 +45,7 @@ Available commands:
 - clear — Clear the terminal screen
 - time — Show current system time
 - random — Generate a random number between 0–99
+- **And +10 more commands. You can see all of them in README.md file**
 
 ## Example usage:
 ```
@@ -57,4 +58,4 @@ YigiTux is licensed under the MIT License. See the LICENSE file in the project r
 
 ## Author
 Yiğit ALP — 2026
-Version 1.2
+Version 1.3
